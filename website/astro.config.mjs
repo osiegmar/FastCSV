@@ -3,6 +3,7 @@ import {defineConfig} from 'astro/config';
 import {unified} from '@astrojs/markdown-remark';
 import starlight from '@astrojs/starlight';
 import starlightLinksValidator from 'starlight-links-validator';
+import csp from './plugins/csp.mjs';
 import rehypeFaqSchema from './plugins/rehype-faq-schema.mjs';
 
 // https://astro.build/config
@@ -152,5 +153,6 @@ export default defineConfig({
                 },
             },
         }),
+        csp(),
     ]
 });

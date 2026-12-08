@@ -1,0 +1,15 @@
+{
+  "name": "fastcsv",
+  "compatibility_date": "2026-11-29",
+  // Assets only, no Worker script: headers come from public/_headers.
+  "assets": {
+    "directory": "./dist",
+    // Unknown paths get dist/404.html with status 404.
+    "not_found_handling": "404-page"
+  },
+  // The site is reachable under its own domain only; the workers.dev and
+  // preview URLs would serve duplicate content.
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [{ "pattern": "fastcsv.org", "custom_domain": true }]
+}

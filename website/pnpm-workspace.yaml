@@ -1,6 +1,7 @@
 allowBuilds:
   esbuild: true
   sharp: true
+  workerd: true
 
 # only install versions published at least 7 days ago (in minutes), as Dependabot does
 minimumReleaseAge: 10080
