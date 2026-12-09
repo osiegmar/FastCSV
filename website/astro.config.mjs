@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import {defineConfig} from 'astro/config';
 import {unified} from '@astrojs/markdown-remark';
+import sitemap from '@astrojs/sitemap';
 import starlight from '@astrojs/starlight';
 import starlightLinksValidator from 'starlight-links-validator';
 import csp from './plugins/csp.mjs';
@@ -15,6 +16,8 @@ export default defineConfig({
         }),
     },
     integrations: [
+        // Listed here, Starlight leaves out its own sitemap; the legal page has noindex and so stays out of it
+        sitemap({filter: (page) => new URL(page).pathname !== '/legal/'}),
         starlight({
             // src/content/docs/404.md is rendered by the regular [...slug] route; Starlight's own 404 route
             // would render the same entry and causes a route conflict warning
@@ -81,6 +84,10 @@ export default defineConfig({
                             label: 'License',
                             link: 'https://github.com/osiegmar/FastCSV/blob/main/LICENSE',
                             attrs: {target: '_blank', style: 'font-style: italic'},
+                        },
+                        {
+                            label: 'Legal notice & privacy',
+                            link: '/legal/',
                         }
                     ]
                 },
