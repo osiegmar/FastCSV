@@ -10,12 +10,12 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/markdown-remark": "^7.3.5",
+    "@astrojs/markdown-remark": "^7.3.10",
     "@astrojs/sitemap": "^3.7.7",
-    "@astrojs/starlight": "^0.42.8",
-    "astro": "^7.4.4",
-    "sharp": "^0.35.5",
-    "starlight-links-validator": "^0.27.0"
+    "@astrojs/starlight": "^0.43.2",
+    "astro": "^7.4.14",
+    "sharp": "^0.35.6",
+    "starlight-links-validator": "^0.27.1"
   },
   "packageManager": "pnpm@12.17.0+sha512.b8d223ebec04b580a89ed206daa71d1bccb6a1ee1d52efa95cc3b0db75271561df8f0d8e2c43add39c5ec08018af7a8a95108e7090f95a29f88727b7a40fd53d",
   "devDependencies": {
