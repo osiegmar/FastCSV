@@ -55,7 +55,7 @@ jobs:
   # A separate job so that only it sees the Cloudflare secrets. It deploys the files the build job made
   # and builds nothing itself, so no site code runs next to the secrets.
   deploy:
-    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    if: github.repository == 'osiegmar/FastCSV' && github.ref == 'refs/heads/main'
     needs: build
     runs-on: ubuntu-24.04-arm
     permissions:

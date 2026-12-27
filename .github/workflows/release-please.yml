@@ -9,6 +9,7 @@ permissions: {}
 
 jobs:
   release-please:
+    if: github.repository == 'osiegmar/FastCSV'
     runs-on: ubuntu-24.04-arm
     permissions:
       contents: write
